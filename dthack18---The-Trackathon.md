@@ -3,6 +3,7 @@
 In our DTHACK18 - **_the Trackathon_** - we will introduce you into some topics of the so called **WiFi-Tracking**!
 
 ..from www:
+
 We detect Devices which send so called WiFi-Beacons ( mobile, NB, SmartWatch, TomTom,….)
 Users have to do nothing to be detected as the WiFi and Bluetooth radios integrated in their smartphones 
 (mobile, hands-free and cell phones) periodically send a "hellow!" message telling about their presence.
