@@ -55,4 +55,6 @@ Basic-Test of your IDE-Setup:
 
 
 **Credits & Thanks you to those sources and pages:**
+
 [Arduino for beginners](http://karma-laboratory.com/workshops/arduinoforprogrammers/installing_arduino.html)
+[Getting started with NodeMCU (ESP8266 tutorial #1)](https://www.youtube.com/watch?v=NEo1WsT5T7s)
