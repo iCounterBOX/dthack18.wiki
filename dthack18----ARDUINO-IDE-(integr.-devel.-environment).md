@@ -53,8 +53,10 @@ Basic-Test of your IDE-Setup:
 [click opload](http://karma-laboratory.com/workshops/arduinoforprogrammers/images/verify_and_upload.png)
 [Result should look like this..](http://agcross.com/wp-content/uploads/2015/09/Flashing-custom-firmware-to-the-ESP8266-with-Arduino-IDE.png)
 
+DONE :-)  the Arduino IDE for the NodeMCU is ready to use!
 
-**Credits & Thanks you to those sources and pages:**
+**Credits & Thanks to those guy´s, sources and pages:**
 
-[Arduino for beginners](http://karma-laboratory.com/workshops/arduinoforprogrammers/installing_arduino.html)
-[Getting started with NodeMCU (ESP8266 tutorial #1)](https://www.youtube.com/watch?v=NEo1WsT5T7s)
+[Arduino for beginners](http://karma-laboratory.com/workshops/arduinoforprogrammers/installing_arduino.html); 
+[Getting started with NodeMCU (ESP8266 tutorial #1)](https://www.youtube.com/watch?v=NEo1WsT5T7s);
+[Installieren und Einrichtung von NodeMCU/ESP8266 Board für die Arduino IDE](https://www.makershop.de/nodemcu-installieren/);
