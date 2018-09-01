@@ -39,6 +39,15 @@ Several data structures are used (but not exposed, i.e. they need to be explicit
 
 ![structure wifi](https://www.carvesystems.com/media/filer_public_thumbnails/filer_public/af/b7/afb7a40d-7053-48b9-b130-f0f4976e7ad7/sniffer_data_structures.png__1280x720_q85_crop_subsampling-2_upscale.jpg)
  
+**Which Device( e.g microController) is able to do such SCANS?**
+
+Basically every Router at “home” which is able run some Monitor-Mode and some WireShark your fine.
+But then you ONLY “see”  devices are “around” this Router. 
+We focus Usecases which collect huge amounts of such Devices …for Example in a MESH or Network. Even more collect all those Data to SHOW “Moves” of Devices or HeatMaps  vor very specific UseCases.
+
+ALL this is possible with this BUG:       the   NodeMcu Lolin ESP8266 E-12
+
+![Node](https://cdn.instructables.com/FCL/V0OG/IVO7W206/FCLV0OGIVO7W206.LARGE.jpg?auto=webp&width=678)
 
 Credits and thanks
 
@@ -53,7 +62,8 @@ Credits and thanks
 [passive-wifi-tracking](http://edwardkeeble.com/2014/02/passive-wifi-tracking/);
 [IEEE 802.11 frame format](http://www.studioreti.it/slide/802-11-Frame_E_C.pdf);
 [esp8266 Forum](http://www.esp8266.com/viewtopic.php?f=6&t=1589);
-[Antony Cartwright](https://www.youtube.com/watch?v=NEo1WsT5T7s)
+[Antony Cartwright](https://www.youtube.com/watch?v=NEo1WsT5T7s); 
+[sho8c1rkut](https://www.instructables.com/id/Getting-Started-With-ESP8266LiLon-NodeMCU-V3Flashi/); 
 
-AND..many many more we read and studied the last year!
+_AND..many many more we read and studied the last year!_
 
