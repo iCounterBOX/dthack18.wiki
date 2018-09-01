@@ -1,6 +1,6 @@
 **WTF  we are doing here?**
 
-In our DTHACK18 - **_the Trackathon_** - we will introduce you into some topics of the so called **WiFi-Tracking**!
+In our DTHACK18 - **[the trackathon](https://www.eventbrite.de/e/dthack18-wifi-trackathon-by-deutsche-telekom-registrierung-48911410345?ref=enivtefor001&invite=MTQ4NDM5MDQvY2hyaXN0aW4ua29zc0B0LXN5c3RlbXMuY29tLzA%3D%0A&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformalv2&utm_term=attend)** - we will introduce you into some topics of the so called **WiFi-Tracking**!
 
 ..from www:
 
@@ -45,9 +45,14 @@ Basically every Router at “home” which is able run some Monitor-Mode and som
 But then you ONLY “see”  devices are “around” this Router. 
 We focus Usecases which collect huge amounts of such Devices …for Example in a MESH or Network. Even more collect all those Data to SHOW “Moves” of Devices or HeatMaps  vor very specific UseCases.
 
-ALL this is possible with this BUG:       the   NodeMcu Lolin ESP8266 E-12
+ALL this is possible with this BUG:       the   [NodeMcu Lolin ESP8266 E-12 ( espressif )](https://bbs.espressif.com/)
 
 ![Node](https://cdn.instructables.com/FCL/V0OG/IVO7W206/FCLV0OGIVO7W206.LARGE.jpg?auto=webp&width=678)
+
+In this first **Trackathon** we introduce you into this fantastic world of the W**iFi-Scans**! We will start with some "Hallo World" and will end in more compex examples. Together we will _BrainStorm and see_ what ideas and useCases we´ll getting out of that.
+
+_**Let´s start Coding**_
+
 
 Credits and thanks
 
