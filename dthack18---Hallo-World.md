@@ -6,7 +6,7 @@ This is your setup:
 * [Arduino IDE is UP and running](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
 Please connect the NodeMcu via Usb to your computer..
 
-Please select the [BLINK.INO](http://loop2loop.net/dthack18/thumbs/halloWorld_1.jpg) in Arduino IDE..
+Please select the [BLINK.INO](http://loop2loop.net/dthack18/photos/halloWorld_1.jpg) in Arduino IDE..
 
 OR just copy´n´Paste this code:
 
