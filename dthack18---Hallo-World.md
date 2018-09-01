@@ -3,34 +3,20 @@ It´s just to see if everything is working Fine and properly..
 
 This is your setup:
 
-* [Arduino IDE is UP and running](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
+[Arduino IDE is UP and running](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
 Please connect the NodeMcu via Usb to your computer..
 
-Please select the [BLINK.INO](http://loop2loop.net/dthack18/photos/halloWorld_1.jpg) in Arduino IDE..
+Please select the **BLINK.INO** in Arduino IDE..
 
-OR just copy´n´Paste this code:
+![BLINK.ino](http://loop2loop.net/dthack18/photos/halloWorld_1.jpg) 
 
-/*
-  halloWorld_BLINK.ino
-  Original ESP8266 Blink by Simon Peter ... from the examples in ide
-  Blink the blue LED on the ESP-01 module
-  CK: modified cause we need the ONBOARD LED
-*/
+OR just copy´n´Paste this code: **dthack18_HalloWorld_Blink.ino**
+Its also possible just to double-Click this .ino file...the IDE will open it as well
 
-void setup() {
-  Serial.begin(115200);
-  delay(1000);
-  pinMode(2, OUTPUT);     // Initialize the LED_BUILTIN pin as an output
-  Serial.println("HI the NODE MCU is ready to USE ...LED should BLINK   BLUE ");
-}
+**Please take care** the this little adaption was made in your code:
+_pinMode(2, OUTPUT);     // Initialize the LED_BUILTIN pin as an output_
+..this is necessary for the NodeMcu pinout...
 
-// the loop function runs over and over again forever
-void loop() {
-  digitalWrite(2, LOW);   // Turn the LED on (Note that LOW is the voltage level
-  // but actually the LED is on; this is because
-  // it is active low on the ESP-01)
-  delay(1000);                      // Wait for a second
-  digitalWrite(2, HIGH);  // Turn the LED off by making the voltage HIGH
-  delay(2000);                      // Wait for two seconds (to demonstrate the active low LED)
- Serial.println("Hallo World ");
-}
+To run this code on the MCU we have to Verify, Build and upload - in doubt please check again the [IDE introduction](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))..
+
+The **Blue LED **will blink with some Delay from 1s and 2s
