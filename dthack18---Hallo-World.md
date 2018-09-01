@@ -10,7 +10,7 @@ Please select the **BLINK.INO** in Arduino IDE..
 
 ![BLINK.ino](http://loop2loop.net/dthack18/photos/halloWorld_1.jpg) 
 
-OR just copy´n´Paste this code: **dthack18_HalloWorld_Blink.ino**
+OR just copy´n´Paste this code: [dthack18_HalloWorld_Blink.ino](https://github.com/iCounterBOX/dthack18/blob/master/ExampleCodes/dthack18_HalloWorld_Blink.ino)
 
 Its also possible just to double-Click this .ino file...the IDE will open it as well
 
