@@ -14,7 +14,7 @@ OR just copy´n´Paste this code: [dthack18_HalloWorld_Blink.ino](https://github
 
 Its also possible just to double-Click this .ino file...the IDE will open it as well
 
-**Please take care** the this little adaption was made in your code:
+**Please take care** that this little adaption was made in your code:
 _pinMode(2, OUTPUT);     // Initialize the LED_BUILTIN pin as an output_
 ..this is necessary for the NodeMcu pinout...
 
