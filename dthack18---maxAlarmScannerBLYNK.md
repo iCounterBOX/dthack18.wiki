@@ -28,11 +28,36 @@ Create a new Project with some widgets:
 * Notification 
 
 Some crucial adaption within the BLYNK lib: **BlynkSimpleEsp8266.h**
-ISSUE:  blynk is using a while loop without an "emergancy exit"..it can happen that the wifi connection fails.. in that case the MCU will hang or run into an Error!
+ISSUE:  blynk is using a while loop without an "emergency exit"..it can happen that the wifi connection fails.. in that case the MCU will hang or run into an Error!
+
+Original:
+```
+void connectWiFi(const char* ssid, const char* pass)
+    {
+        BLYNK_LOG2(BLYNK_F("Connecting to "), ssid);
+        WiFi.mode(WIFI_STA);
+        if (WiFi.status() != WL_CONNECTED) {
+            if (pass && strlen(pass)) {
+                WiFi.begin(ssid, pass);
+            } else {
+                WiFi.begin(ssid);
+            }
+        }
+        while (WiFi.status() != WL_CONNECTED) {   // MIGHT impact some issue !!!!!!!
+            BlynkDelay(500);
+        }
+        BLYNK_LOG1(BLYNK_F("Connected to WiFi"));
+
+        IPAddress myip = WiFi.localIP();
+        BLYNK_LOG_IP("IP: ", myip);
+}
+```
 
 Here a (possible ) fix for this:
-
-//KRISTINA / CK / ITcon :26.08.18 - No endles loop..mcu might hang / we leave the loop in case of an issue
+open the include file: D:\..depends on your installation..\libraries\**blynk-library-master\src\BlynkSimpleEsp8266.h**
+```
+In line 43 we modify:
+//KRISTINA / CK / ITcon :26.08.18 - No endles loop..mcu might hang we leave the loop
 		int wifiCounter = 0;
 		while (WiFi.status() != WL_CONNECTED) {
 			BlynkDelay(500);
@@ -46,4 +71,5 @@ Here a (possible ) fix for this:
 				break;
 			}
 		}
+```
 
