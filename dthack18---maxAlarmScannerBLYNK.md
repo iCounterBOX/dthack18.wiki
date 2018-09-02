@@ -32,7 +32,7 @@ Create a new  [new Project](https://user-images.githubusercontent.com/37293282/4
 
 Here are some pictures from The BLYNK APP ( Android ) which fit to our Example Code
 
-[gui1](https://user-images.githubusercontent.com/37293282/44958887-a7756580-aee6-11e8-87c3-d6e183fdfd61.png);
+[theApp](https://user-images.githubusercontent.com/37293282/44958887-a7756580-aee6-11e8-87c3-d6e183fdfd61.png);
 [Terminal](https://user-images.githubusercontent.com/37293282/44958887-a7756580-aee6-11e8-87c3-d6e183fdfd61.png);
 [LCD](https://user-images.githubusercontent.com/37293282/44958898-f6bb9600-aee6-11e8-89b4-2a5c3bdcb7ce.png);
 [Level H](https://user-images.githubusercontent.com/37293282/44958913-5023c500-aee7-11e8-95fe-80468c39dbff.png);
@@ -90,4 +90,10 @@ In line 43 we modify:
 			}
 		}
 ```
+
+Bring all Parts together:
+
+![BreadBoard](https://user-images.githubusercontent.com/37293282/44959251-a7c42f80-aeeb-11e8-9bc8-65a350ef0f42.png)
+
+
 
