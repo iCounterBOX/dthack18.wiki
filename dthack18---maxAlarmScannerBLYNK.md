@@ -108,16 +108,16 @@ In line 43 we modify:
 
 ![blynk code](https://user-images.githubusercontent.com/37293282/44960368-a4866f00-aefe-11e8-8005-e4e00d95217d.png)
 
-Extract the code from the Zip-File into your Work-Folder or just to desktop:
+**Extract the code from the Zip-File into your Work-Folder or just to desktop**
 
 ![extract](https://user-images.githubusercontent.com/37293282/44960397-840ae480-aeff-11e8-82d5-f987c2d67e84.png)
 
-Double-Click maxAlarmScannerBLYNK.ino  - the IDE will get opened automatically!
+**Double-Click maxAlarmScannerBLYNK.ino  - the IDE will get opened automatically!**
 
 ![openInIde](https://user-images.githubusercontent.com/37293282/44960516-6c346000-af01-11e8-9253-f38cc8e6c172.png)
 
 
-Setup and publish maxAlarmScannerBLYNK.ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))  The only adaption we need to do ist the BLYNK auth code ( you got this via email from BLYNK ! )  and the credentials from your AP
+**Setup and publish maxAlarmScannerBLYNK.ino **with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))  The only adaption we need to do ist the BLYNK auth code ( you got this via email from BLYNK ! )  and the credentials from your AP
 
 
 ```
@@ -138,7 +138,11 @@ If there is no compile-Error the blue LED is fast blinking during the Upload pro
 
 ![ok](https://user-images.githubusercontent.com/37293282/44960617-08ab3200-af03-11e8-8687-152e88e7bdbe.png)
 
-This will be the final Result:
+**In parallel we can see the Scan_Output also on the serial Monitor from the Arduino IDE**
+
+![IDE_serialMonitor](https://user-images.githubusercontent.com/37293282/44960734-f16d4400-af04-11e8-9ee1-606a47e93b62.png)
+
+**This will be the final Result - Congradulation **
 
 ![fin](https://user-images.githubusercontent.com/37293282/44960692-10b7a180-af04-11e8-970f-bfaf96e3a6c8.png)
 
