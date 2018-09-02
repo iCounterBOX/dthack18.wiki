@@ -55,6 +55,9 @@ void connectWiFi(const char* ssid, const char* pass)
 
 Here a (possible ) fix for this:
 open the include file: D:\..depends on your installation..\libraries\**blynk-library-master\src\BlynkSimpleEsp8266.h**
+
+![blynkIncludeFile](https://user-images.githubusercontent.com/37293282/44958490-3f705080-aee1-11e8-8005-05853b70f46a.png)
+
 ```
 In line 43 we modify:
 //KRISTINA / CK / ITcon :26.08.18 - No endles loop..mcu might hang we leave the loop
