@@ -114,7 +114,10 @@ Extract the code from the Zip-File into your Work-Folder or just to desktop:
 
 Double-Click maxAlarmScannerBLYNK.ino  - the IDE will get opened automatically!
 
-Setup and publish maxAlarmScannerBLYNK.ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
+![openInIde](https://user-images.githubusercontent.com/37293282/44960516-6c346000-af01-11e8-9253-f38cc8e6c172.png)
+
+
+Setup and publish maxAlarmScannerBLYNK.ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))  The only adaption we need to do ist the BLYNK auth code ( you got this via email from BLYNK ! )  and the credentials from your AP
 
 
 ```
@@ -126,4 +129,18 @@ char auth[] = "the authCode from Blynk";
 char ssid[] = "yourAPssid";
 char pass[] = "yourAPpw";
 ```
+
+**Verify and Upload the sketch**
+
+![upload](https://user-images.githubusercontent.com/37293282/44960569-2fb53400-af02-11e8-9d11-1afa91ca1708.png)
+
+If there is no compile-Error the blue LED is fast blinking during the Upload process. The IDE Gui will show something like this:
+
+![ok](https://user-images.githubusercontent.com/37293282/44960617-08ab3200-af03-11e8-8687-152e88e7bdbe.png)
+
+This will be the final Result:
+
+![fin](https://user-images.githubusercontent.com/37293282/44960692-10b7a180-af04-11e8-970f-bfaf96e3a6c8.png)
+
+
 
