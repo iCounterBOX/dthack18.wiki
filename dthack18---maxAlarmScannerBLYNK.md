@@ -1,4 +1,26 @@
-We use the NodeMcu as a wifiScanner in combination with BLYNK
+We use the NodeMcu as a wifiScanner in combination with BLYNK.
+The challenge with this sketch is the Channel-Hopping which we use in promiscuous-Mode. During this Loop a connection to BLYNK ( any other AP...or even Cloud ..) is not possible. Promiscuous Mode is NOT allowing OTHER Modes beside or in Parallel!
+
+**The trick** here is to "Pause/Delay" for some Time X.
+The Channelhop is doing every 1 Second. With **14 Wifi-Channels** we need approx 14 Second.
+After THIS we send some state-Data to BLYNK. With Blynk.begin(auth, ssid, pass);  we initiate a connection ( new connection ) to BLYNK.
+Loop:  14Sec-Scan -- BLYNK -- 14Sec-Scan -- -- BLYNK -- 14Sec-Scan -- ............
+
+Parallel to all this the scanned Device-Data ( e.g. MAC,..) is stored in an Array. This Array is limited by **MAX_MAC_DEVICES_IN_ARRAY** ( e.g. 400 ).
+
+If this BUFFER is Full or the  **RESET_OUTER_LOOP_LONG_TIMER** is reached we may send this Data to a **Cloud-Server**.
+Function **sendDataPack()** is handling this - In T**HIS EXAMPLE we only have the BASIC concept for this DataTransfer into the CLOUD!! In This Code is NO cloud connection!**
+
+Other highlights/challanges:
+
+* IoT_WatchDog
+* Timer for TimeAfterLastRestart ( BetriebsStundenZähler )
+* tone(piezoPin, 4500, 1);   // **optional**..you will hear a "klick, click,.." if you connect a piezo speaker
+* Callback for promiscuous mode
+* OledMessage
+* adler32-HASH
+* Inner and Outer Millis-Loops
+
 
 Parts:
 
