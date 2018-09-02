@@ -98,7 +98,7 @@ In line 43 we modify:
 		}
 ```
 
-Bring all Parts together:
+**Bring all Parts together**
 
 ![BreadBoard](https://user-images.githubusercontent.com/37293282/44959503-92e99b00-aeef-11e8-98f8-edf0bec1c9d3.png)
 
@@ -106,10 +106,13 @@ Bring all Parts together:
 
 **Checkout the ExampleCode** for **maxAlarmScannerBLYNK.ino**
 
-![checkout the code](https://user-images.githubusercontent.com/37293282/44960397-840ae480-aeff-11e8-82d5-f987c2d67e84.png)
-
-
 ![blynk code](https://user-images.githubusercontent.com/37293282/44960368-a4866f00-aefe-11e8-8005-e4e00d95217d.png)
+
+Extract the code from the Zip-File into your Work-Folder or just to desktop:
+
+![extract](https://user-images.githubusercontent.com/37293282/44960397-840ae480-aeff-11e8-82d5-f987c2d67e84.png)
+
+Double-Click maxAlarmScannerBLYNK.ino  - the IDE will get opened automatically!
 
 Setup and publish maxAlarmScannerBLYNK.ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
 
