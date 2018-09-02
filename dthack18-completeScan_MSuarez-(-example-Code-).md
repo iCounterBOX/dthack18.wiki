@@ -1,0 +1,10 @@
+
+ALL CREDITS are GOING to:
+ESP8266 Simple sniffer from  2018 Carve Systems LLC and  Angel Suarez-B Martin
+https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/
+
+The adaption we made is concerning the **SSID** from the Devices:
+Adapted for the SSID fronm the sender DEVICE! ( ProbeRequest )
+
+The result look like this:
+
