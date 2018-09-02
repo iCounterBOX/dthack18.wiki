@@ -104,9 +104,16 @@ Bring all Parts together:
 
 ![fritzing](https://user-images.githubusercontent.com/37293282/44959522-14d9c400-aef0-11e8-9199-b23126a72d87.png)
 
-Setup and publish .ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
+**Checkout the ExampleCode** for **maxAlarmScannerBLYNK.ino**
 
-Just copy n paste the example and **adapt your wifi settings**:
+![checkout the code](https://user-images.githubusercontent.com/37293282/44960397-840ae480-aeff-11e8-82d5-f987c2d67e84.png)
+
+
+![blynk code](https://user-images.githubusercontent.com/37293282/44960368-a4866f00-aefe-11e8-8005-e4e00d95217d.png)
+
+Setup and publish maxAlarmScannerBLYNK.ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
+
+
 ```
 // You should get Auth Token in the Blynk App.
 // Go to the Project Settings (nut icon).
