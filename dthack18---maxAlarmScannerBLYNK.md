@@ -164,7 +164,7 @@ If there is no compile-Error the blue LED is fast blinking during the Upload pro
 
 ![IDE_serialMonitor](https://user-images.githubusercontent.com/37293282/44960734-f16d4400-af04-11e8-9ee1-606a47e93b62.png)
 
-**This will be the final Result**  - **Conradiualtion**
+**This will be the final Result**  - **congratulation**
 
 ![fin](https://user-images.githubusercontent.com/37293282/44960692-10b7a180-af04-11e8-970f-bfaf96e3a6c8.png)
 
