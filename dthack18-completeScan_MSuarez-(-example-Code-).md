@@ -10,3 +10,4 @@ The result look like this:
 
 ![oled](http://loop2loop.net/dthack18/photos/MSuarez_scanner.jpg)
 
+THIS is the [modified code..](https://github.com/iCounterBOX/dthack18/tree/master/ExampleCodes/completeScan_MSuarez)..
