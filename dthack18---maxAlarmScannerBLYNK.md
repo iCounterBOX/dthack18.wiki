@@ -73,7 +73,10 @@ void connectWiFi(const char* ssid, const char* pass)
 ```
 
 Here a (possible ) fix for this:
-open the include file: D:\..depends on your installation..\libraries\**blynk-library-master\src\BlynkSimpleEsp8266.h**
+open the include file: D:\ xxdepends on your installation..\libraries\**blynk-library-master\src\BlynkSimpleEsp8266.h**
+
+or D:\ALL_DEVEL\ARDUINI_NodeMCU8266\EXAMPLES\libraries\Blynk\src\BlynkSimpleEsp8266.h   
+( depending on your local istall of Arduino IDE )
 
 ![blynkIncludeFile](https://user-images.githubusercontent.com/37293282/44958490-3f705080-aee1-11e8-8005-05853b70f46a.png)
 
