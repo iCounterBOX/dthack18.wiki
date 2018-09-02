@@ -117,7 +117,7 @@ In line 43 we modify:
 ![openInIde](https://user-images.githubusercontent.com/37293282/44960516-6c346000-af01-11e8-9253-f38cc8e6c172.png)
 
 
-**Setup and publish maxAlarmScannerBLYNK.ino **with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))  The only adaption we need to do ist the BLYNK auth code ( you got this via email from BLYNK ! )  and the credentials from your AP
+**Setup and publish maxAlarmScannerBLYNK.ino** with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))  The only adaption we need to do ist the BLYNK auth code ( you got this via email from BLYNK ! )  and the credentials from your AP
 
 
 ```
@@ -142,7 +142,7 @@ If there is no compile-Error the blue LED is fast blinking during the Upload pro
 
 ![IDE_serialMonitor](https://user-images.githubusercontent.com/37293282/44960734-f16d4400-af04-11e8-9ee1-606a47e93b62.png)
 
-**This will be the final Result - Congradulation **
+**This will be the final Result**  - **Conradiualtion**
 
 ![fin](https://user-images.githubusercontent.com/37293282/44960692-10b7a180-af04-11e8-970f-bfaf96e3a6c8.png)
 
