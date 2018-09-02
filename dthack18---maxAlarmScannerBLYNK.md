@@ -40,6 +40,10 @@ Here are some pictures from The BLYNK APP ( Android ) which fit to our Example C
 [Notify](https://user-images.githubusercontent.com/37293282/44958944-ba3c6a00-aee7-11e8-80a8-b3ecd3c47d0f.png);
 [ProjectSettings](https://user-images.githubusercontent.com/37293282/44958988-359e1b80-aee8-11e8-98b2-0a7b5a20b38e.png)
 
+Your BLYNK-APP should look like this:
+
+![BLYNK-APP](https://user-images.githubusercontent.com/37293282/44959485-3dad8980-aeef-11e8-8840-95f5132cd524.png)
+
 **OPTIONAL:**
 
 Some crucial adaption within the BLYNK lib: **BlynkSimpleEsp8266.h**
@@ -93,7 +97,20 @@ In line 43 we modify:
 
 Bring all Parts together:
 
-![BreadBoard](https://user-images.githubusercontent.com/37293282/44959251-a7c42f80-aeeb-11e8-9bc8-65a350ef0f42.png)
+![BreadBoard](https://user-images.githubusercontent.com/37293282/44959503-92e99b00-aeef-11e8-98f8-edf0bec1c9d3.png)
 
+![fritzing](https://user-images.githubusercontent.com/37293282/44959522-14d9c400-aef0-11e8-9199-b23126a72d87.png)
 
+Setup and publish .ino with [Arduino IDE](https://github.com/iCounterBOX/dthack18/wiki/dthack18----ARDUINO-IDE-(integr.-devel.-environment))
+
+Just copy n paste the example and **adapt your wifi settings**:
+```
+// You should get Auth Token in the Blynk App.
+// Go to the Project Settings (nut icon).
+char auth[] = "the authCode from Blynk";
+
+//wlanRouter @ Home
+char ssid[] = "yourAPssid";
+char pass[] = "yourAPpw";
+```
 
