@@ -4,7 +4,7 @@ In our DTHACK18 - **[the trackathon](https://www.eventbrite.de/e/dthack18-wifi-t
 
 ..from www:
 
-We detect Devices which send so called WiFi-Beacons ( mobile, NB, SmartWatch, TomTom,….)
+We detect Devices which send Probe-Requests ( mobile, NB, SmartWatch, TomTom,….)
 Users have to do nothing to be detected as the WiFi and Bluetooth radios integrated in their smartphones 
 (mobile, hands-free and cell phones) periodically send a "hellow!" message telling about their presence.
 •	The MAC address of the wireless interface, which allows to identify it uniquely.
@@ -19,18 +19,15 @@ DB ID 	Timestamp 	        MAC 	                AP 	        RSSI 	Vendor
 53483 	2012-04-24 07:56:25 	C4:2C:03:96:0E:4A 			69 	Apple
 53482 	2012-04-24 09:11:26 	D8:2A:7E:10:1E:63 	myNiceBar 	60 	Nokia Corporation
 
-just detects the "beacon frames" originated by the WiFi and Bluetooth radios integrated in the smartphones. Users just need to have the WiFi radio ON with the visible option activated.
+Users just need to have the WiFi radio ON with the visible option activated.
 
-In both WiFi and Bluetooth radios these zones can also be increased or decreased by using a different antenna for the module as it counts with an standard N-Male connector. The default antenna which comes with the scanning modules is an omnidirectional antenna with a gain of 5 dBi.
 
 **Some good explanation of those probeRequests:**
 
 Probe-Request-Buffer-Struct - !the original Struct is from Espresif!! The MIT License (MIT)
 [https://github.com/ly0/esp8266-smartlink](https://github.com/ly0/esp8266-smartlink)
-[https://github.com/ly0/esp8266-smartlink/blob/master/network_80211.h](https://github.com/ly0/esp8266-smartlink/blob/master/network_80211.h)
 
 [ProbeRequest Packs](https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/):
-https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/
 
 Wifi-Scan [Example](https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/)
 
@@ -44,10 +41,6 @@ Several data structures are used (but not exposed, i.e. they need to be explicit
 Basically every Router at “home” which is able run some Monitor-Mode and some WireShark your fine.
 But then you ONLY “see”  devices are “around” this Router. 
 We focus Usecases which collect huge amounts of such Devices …for Example in a MESH or Network. Even more collect all those Data to SHOW “Moves” of Devices or HeatMaps  vor very specific UseCases.
-
-ALL this is possible with this BUG:       the   [NodeMcu Lolin ESP8266 E-12 ( espressif )](https://bbs.espressif.com/)
-
-![Node](https://cdn.instructables.com/FCL/V0OG/IVO7W206/FCLV0OGIVO7W206.LARGE.jpg?auto=webp&width=678)
 
 In this first **Trackathon** we introduce you into this fantastic world of the W**iFi-Scans**! We will start with some "Hallo World" and will end in more compex examples. Together we will _BrainStorm and see_ what ideas and useCases we´ll getting out of that.
 
