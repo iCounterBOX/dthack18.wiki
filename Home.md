@@ -2,11 +2,11 @@
 
 In our DTHACK18 - **[the trackathon](https://www.eventbrite.de/e/dthack18-wifi-trackathon-by-deutsche-telekom-registrierung-48911410345?ref=enivtefor001&invite=MTQ4NDM5MDQvY2hyaXN0aW4ua29zc0B0LXN5c3RlbXMuY29tLzA%3D%0A&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformalv2&utm_term=attend)** - we will introduce you into some topics of the so called **WiFi-Tracking**!
 
-..from www:
-
-We detect Devices which send Probe-Requests ( mobile, NB, SmartWatch, TomTom,….)
+```
+We detect Devices which send Probe-Requests ( mobile, NB, SmartWatch, TomTom)
 Users have to do nothing to be detected as the WiFi and Bluetooth radios integrated in their smartphones 
 (mobile, hands-free and cell phones) periodically send a "hellow!" message telling about their presence.
+
 •	The MAC address of the wireless interface, which allows to identify it uniquely.
 •	The strength of the signal (RSSI), which gives us the average distance of the device from the scanning point.
 •	The vendor of the smartphone (Apple, Samsung, etc)
@@ -18,7 +18,7 @@ Example of information monitored by the WiFi Scanner:
 DB ID 	Timestamp 	        MAC 	                AP 	        RSSI 	Vendor
 53483 	2012-04-24 07:56:25 	C4:2C:03:96:0E:4A 			69 	Apple
 53482 	2012-04-24 09:11:26 	D8:2A:7E:10:1E:63 	myNiceBar 	60 	Nokia Corporation
-
+```
 Users just need to have the WiFi radio ON with the visible option activated.
 
 
