@@ -21,7 +21,6 @@ DB ID 	Timestamp 	        MAC 	                AP 	        RSSI 	Vendor
 ```
 Users just need to have the WiFi radio ON with the visible option activated.
 
-
 **Some good explanation of those probeRequests:**
 
 Probe-Request-Buffer-Struct - !the original Struct is from Espresif!! The MIT License (MIT)
