@@ -52,15 +52,9 @@ Credits and thanks
 [FirmWare](https://github.com/nodemcu/nodemcu-firmware/releases); 
 [Espressif](http://www.espressif.com/en);
 [kalanda](https://github.com/kalanda/esp8266-sniffer);
-[Neil Kolban](https://github.com/nkolban);
-[Neil Kolban](http://neilkolban.com/tech/esp8266/);
-[track-mobiles-banned-by-City-of-London](http://www.telegraph.co.uk/technology/news/10237811/Bins-that-track-mobiles-banned-by-City-of-London-Corporation.html);
-[have-you-been-your-smartphones-wi-fi-is-telling-everyone](http://arstechnica.com/information-technology/2014/11/where-have-you-been-your-smartphones-wi-fi-is-telling-everyone/);
 [passive-wifi-tracking](http://edwardkeeble.com/2014/02/passive-wifi-tracking/);
 [IEEE 802.11 frame format](http://www.studioreti.it/slide/802-11-Frame_E_C.pdf);
 [esp8266 Forum](http://www.esp8266.com/viewtopic.php?f=6&t=1589);
-[Antony Cartwright](https://www.youtube.com/watch?v=NEo1WsT5T7s); 
-[sho8c1rkut](https://www.instructables.com/id/Getting-Started-With-ESP8266LiLon-NodeMCU-V3Flashi/); 
 
 _AND..many many more we read and studied the last year!_
 
