@@ -1,3 +1,6 @@
+
+!! This code ist still in BUILD !!...Description is pointing the Basic Concept..
+
 We use the NodeMcu as a wifiScanner in combination with BLYNK.
 The challenge with this sketch is the Channel-Hopping which we use in promiscuous-Mode. During this Loop a connection to BLYNK ( any other AP...or even Cloud ..) is not possible. Promiscuous Mode is NOT allowing OTHER Modes beside or in Parallel!
 
