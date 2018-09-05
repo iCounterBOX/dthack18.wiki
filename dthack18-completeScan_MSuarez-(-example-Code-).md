@@ -10,4 +10,4 @@ Adapted for the SSID from the sender DEVICE! ( ProbeRequest )
 
 ![oled](http://loop2loop.net/dthack18/photos/MSuarez_scanner.jpg)
 
-THIS is the [modified code..](https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/)..
+THIS is the [ code..](https://www.carvesystems.com/blog/advanced-esp-part-one-simple-sniffer/)..
