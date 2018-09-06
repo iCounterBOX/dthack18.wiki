@@ -41,7 +41,12 @@ Basically every Router at “home” which is able run some Monitor-Mode and som
 But then you ONLY “see”  devices are “around” this Router. 
 We focus Usecases which collect huge amounts of such Devices …for Example in a MESH or Network. Even more collect all those Data to SHOW “Moves” of Devices or HeatMaps  vor very specific UseCases.
 
-In this first **Trackathon** we introduce you into this fantastic world of the W**iFi-Scans**! We will start with some "Hallo World" and will end in more compex examples. Together we will _BrainStorm and see_ what ideas and useCases we´ll getting out of that.
+In this first **Trackathon** we introduce you into this fantastic world of the W**iFi-Scans**!  Together we will _BrainStorm and see_ what ideas and useCases we´ll getting out of that.
+
+This is the HW we use within this Trackathon ( **NodeMcu ESP8266** )...( ...for sure..you can take any other BUG which you prefer for setup..)
+
+![grafik](https://user-images.githubusercontent.com/37293282/45158405-32ef3f00-b1e4-11e8-8e37-8c5fdb4ac697.png)
+
 
 _**Let´s start Coding**_
 
