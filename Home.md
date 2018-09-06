@@ -43,7 +43,7 @@ We focus Usecases which collect huge amounts of such Devices …for Example in a
 
 In this first **Trackathon** we introduce you into this fantastic world of the W**iFi-Scans**!  Together we will _BrainStorm and see_ what ideas and useCases we´ll getting out of that.
 
-This is the HW we use within this Trackathon ( **NodeMcu ESP8266** )...( ...for sure..you can take any other BUG which you prefer for setup..)
+This is the HW we use within this Trackathon ( **NodeMcu ESP8266** )...( ...for sure..you can take any other BUG which you prefer for your  setup..)
 
 ![grafik](https://user-images.githubusercontent.com/37293282/45158405-32ef3f00-b1e4-11e8-8e37-8c5fdb4ac697.png)
 
