@@ -20,5 +20,9 @@ https://www.youtube.com/watch?v=5ZzoiHvH_Vs
 ![grafik](https://user-images.githubusercontent.com/37293282/45268540-1837f700-b47e-11e8-8ab9-4abdbfa22acb.png)
 
 
-If you have some experience on this stuff or other ideas on how to visualize Big Data with other OpenSource tools - would be great to share this with us on the Trackathon.
+
+e.g. [kepler.gl](https://www.youtube.com/watch?v=y-SA6bOv4Eo)   was shown on #DTHACK18..
+
+![grafik](https://user-images.githubusercontent.com/37293282/45585226-61a29f00-b8e1-11e8-8c12-3ec8038ef98e.png)
+
 
