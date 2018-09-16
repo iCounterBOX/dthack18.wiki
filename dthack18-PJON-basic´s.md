@@ -10,7 +10,7 @@ this is the wire:
 
 ![grafik](https://user-images.githubusercontent.com/37293282/45591873-6efe6e80-b95f-11e8-9539-e86452c45c18.png)
 
-This is the setup on a breadBoard: ( left is RX ..richt mcu is TX )
+This is the setup on a breadBoard: ( left is RX ..right mcu is TX )
 
 ![grafik](https://user-images.githubusercontent.com/37293282/45591943-e385dd00-b960-11e8-9fc1-dbc1ce0ab939.png)
 
